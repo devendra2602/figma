@@ -1,0 +1,459 @@
+@media only screen and (min-width: 200px) and (max-width: 575px) {
+  .headermid {
+    flex-direction: column;
+    padding: 10px;
+    text-align: center;
+  }
+
+  .headermid figure img {
+    width: 130px;
+  }
+
+  .btnouter {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: white;
+    justify-content: center;
+    gap: 10px;
+    padding: 10px 10px;
+    box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+    z-index: 9999; 
+  }
+
+  .btnouter button {
+    flex: 1;
+    padding: 10px 8px;
+    font-size: 14px;
+  }
+
+  .inner-container {
+    flex-direction: column;
+    gap: 30px;
+    padding: 0 15px;
+  }
+
+  .container-left,
+  .container-right {
+    width: 100%;
+  }
+
+  .container-left h2 {
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .container-left img {
+    width: 100%;
+    height: auto;
+  }
+
+  .left-buttons {
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  .left-buttons button {
+    width: 100%;
+  }
+
+  .blue-bg {
+    padding: 150px 0;
+    border-radius: 50%;
+  }
+
+  .form-Bg {
+    width: 90%;
+    padding: 20px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding-top: 60px;
+  }
+
+  .form-Bg form input {
+    width: 100%;
+  }
+
+  .container-right button {
+    width: 100%;
+  }
+
+    .outer-container {
+    width: 90%;
+    flex-wrap: wrap;
+    justify-content: center;
+    box-shadow: none;
+    padding-bottom: 30px;
+  }
+
+  .info-box {
+    width: 45%;
+    max-width: 300px;
+    margin-bottom: 20px;
+    background-color: #E9F5FF;
+    border-radius: 10px;
+  }
+
+  .info-box:nth-child(5) {
+    width: 45%;
+    text-align: center;
+  }
+
+  
+  .main2-content {
+    width: 90%;
+  }
+
+  .main2-grid {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .main2-box {
+    flex-basis: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .main2-box img {
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+
+  .box-text h2 {
+    font-size: 18px;
+  }
+
+  .box-text p {
+    font-size: 14px;
+  }
+
+  .main2-btn {
+    width: 50%;
+    max-width: 300px;
+    margin-bottom: 10px;
+  }
+
+  .section-content {
+    width: 90%;
+  }
+
+  .services-grid {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .service-box {
+    flex-basis: 100%;
+  }
+
+  .service-box h4 {
+    font-size: 16px;
+    margin: 16px 0px 10px;
+  }
+
+  .service-box p {
+    font-size: 14px;
+  }
+
+  .img-back-box {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 12px;
+  }
+
+  .service-box img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .main2-container-content {
+    flex-direction: column;
+    padding: 20px 15px;
+    gap: 30px;
+  }
+
+  .main2-content-left,
+  .right-section-unique {
+    flex: 100%;
+    max-width: 100%;
+  }
+
+  .main2-btn-wrapper-2 {
+    text-align: center;
+    justify-content: center;
+  }
+
+  .main2-button {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .circle-deco-unique {
+    display: none;
+  }
+
+  .main-photo-unique {
+    top: 0;
+    padding-bottom: 30px;
+  }
+
+  .overlay-photo-unique {
+    width: 90%;
+  }
+
+  .right-section-unique {
+    background-color: #F7FAFF;
+    padding: 20px;
+  }
+
+
+
+
+  
+
+
+  .main4-content h1 {
+    font-size: 28px;
+  }
+
+  .main4-content p {
+    font-size: 16px;
+  }
+
+  .main4-nav ul {
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding-bottom: 10px;
+  }
+
+  .main4-lists {
+    flex-direction: column;
+  }
+
+  .left-list, .right-list {
+    width: 100%;
+    padding: 15px;
+  }
+
+
+  .main-4-button {
+    width: 100%;
+    font-size: 15px;
+    margin-bottom: 40px;
+  }
+
+  .main4-nav ul {
+    gap: 15px;
+  }
+
+  .main4-content h1 {
+    font-size: 24px;
+  }
+
+  .main4-content p {
+    font-size: 15px;
+  }
+
+
+  
+  
+
+  .feature-box {
+    flex-basis: 45%;
+  }
+
+  .main5-content h1 {
+    font-size: 28px;
+  }
+
+  .main5-content p {
+    font-size: 13px;
+  }
+
+
+  .feature-box {
+    flex-basis: 100%;
+  }
+
+  .main5-content h1 {
+    font-size: 24px;
+  }
+
+  .main5-content p {
+    font-size: 13px;
+  }
+
+  .main5-button {
+    width: 100%;
+    margin-bottom: 30px;
+  }
+
+
+
+   
+
+
+  .profile-box {
+    flex-basis: 100%;
+  }
+
+  .main6-container h1 {
+    font-size: 28px;
+  }
+
+  .main6-middle h4 {
+    font-size: 26px;
+  }
+
+  .main6-bottom {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 15px;
+    margin-bottom: 30px;
+  }
+
+  .main6-bottom img {
+   display: none;
+  }
+
+  .main6-button {
+    width: 100%;
+    max-width: 200px;
+  }
+
+
+  .main6-container h1 {
+    font-size: 24px;
+  }
+
+  .main6-container p {
+    font-size: 14px;
+  }
+
+  .main6-middle h4 {
+    font-size: 22px;
+  }
+
+  .main6-middle p {
+    font-size: 14px;
+  }
+
+  .profile-box {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .profile-box img {
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+
+  .profile-info {
+    text-align: center;
+  }
+
+
+  
+
+
+  .faq-box {
+    width: 90%;
+  }
+
+  .faq-header h2,
+  .faq-header h3 {
+    font-size: 14px;
+  }
+
+  .faq-content {
+    font-size: 14px;
+  }
+
+  .main7-container h1 {
+    font-size: 28px;
+  }
+
+  .main7-container p {
+    font-size: 13px;
+  }
+
+  .main7-button {
+    font-size: 14px;
+    padding: 8px 20px;
+    margin-bottom: 30px;
+  }
+
+
+  .faq-box {
+    width: 100%;
+    padding: 12px;
+  }
+
+  .faq-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .faq-header .icon {
+    align-self: flex-end;
+    margin-top: 8px;
+  }
+
+  .main7-container h1 {
+    font-size: 24px;
+  }
+
+  .main7-container p {
+    font-size: 12px;
+  }
+
+  .faq-header h2,
+  .faq-header h3 {
+    font-size: 13px;
+  }
+
+  .faq-content {
+    font-size: 13px;
+  }
+
+  .main7-button {
+    font-size: 13px;
+    padding: 8px 18px;
+  }
+
+  
+
+ .main8-container h1 {
+    font-size: 18px;
+    margin-bottom: 30px;
+  }
+
+  .main8 {
+    padding: 40px 15px;
+    margin-bottom: 40px;
+  }
+
+  
+
+  .main9 {
+    margin-bottom:40px ;
+  }
+   .main9-content p {
+    font-size: 13px;
+  }
+
+  .main9-content img {
+    width: 80px;
+  }
+
+  .copyright {
+    font-size: 12px;
+  }
+
+
+}
